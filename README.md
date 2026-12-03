@@ -10,7 +10,7 @@ Dispositivo *wearable* compacto diseñado para el monitoreo y conteo automático
 
 | Vista Frontal (Top — SMD, OLED y Sensor) | Vista Trasera (Bottom — XIAO ESP32-S3 y Alimentación) |
 | :---: | :---: |
-| ![SwimCore PCB Top](https://raw.githubusercontent.com/victoriavbon/SwimCore/main/Images/pcb-assembled-top.jpg) | ![SwimCore PCB Bottom](https://raw.githubusercontent.com/victoriavbon/SwimCore/main/Images/pcb-assembled-bottom.jpg) |
+| ![SwimCore PCB Top](https://raw.githubusercontent.com/victoriavbon/SwimCore/main/Images/pcb_assembled_top.jpeg) | ![SwimCore PCB Bottom](https://raw.githubusercontent.com/victoriavbon/SwimCore/main/Images/pcb_assembled_bottom.jpeg) |
 
 ---
 
