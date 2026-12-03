@@ -17,6 +17,7 @@ Dispositivo *wearable* compacto diseñado para el monitoreo y conteo automático
 ## Demostración de funcionamiento
 https://github.com/user-attachments/assets/f40a49a0-d312-4148-a2ab-2b668dccf6d0
 
+---
 
 ## Especificaciones Técnicas
 
