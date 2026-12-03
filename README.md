@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/f40a49a0-d312-4148-a2ab-2b668dccf6d0
+
 # SwimCore (`SWM-S3-ICM-R10`) — Rev 1.0
 
 Dispositivo *wearable* compacto diseñado para el monitoreo y conteo automático de vueltas en natación. Desarrollado como proyecto final de la materia **Diseño de PCBs** en la **Universidad Anáhuac Querétaro**.
