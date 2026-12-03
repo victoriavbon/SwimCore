@@ -28,9 +28,9 @@ Dispositivo *wearable* compacto diseñado para el monitoreo y conteo automático
 ## Estructura del Repositorio
 
 * **[`Wiki`](https://github.com/victoriavbon/SwimCore/wiki):** Manual de usuario, guía de inicio rápido, diagrama de bloques, árbol de potencia, pinout y BOM detallado.
-* **[`HW_Package/Schematic/`](https://github.com/victoriavbon/SwimCore/blob/main/HW_Package/Schematic/EsquematicoProyectoSMD_ESP.pdf):** Esquemático completo Rev 1.0 en PDF y reporte de capas.
+* **[`HW_Package/Schematic/`](https://github.com/victoriavbon/SwimCore/blob/main/HW_Package/Schematic/SwimCore_Schematic.pdf):** Esquemático completo Rev 1.0 en PDF y reporte de capas.
 * **[`HW_Package/BOM/`](https://github.com/victoriavbon/SwimCore/blob/main/HW_Package/BOM/SwimCore_BOM.BomDoc):** Lista de materiales generada en Altium Designer (`.BomDoc`).
-* **[`HW_Package/Gerber/`](https://github.com/victoriavbon/SwimCore/blob/main/HW_Package/Gerber/Project_Outputs_for_Proyecto_Final_RegA_SMD.zip):** Archivos Gerber de fabricación, taladros NC Drill y reporte DRC.
+* **[`HW_Package/Gerber/`](https://github.com/victoriavbon/SwimCore/blob/main/HW_Package/Gerber/SwimCore_GerberFiles.zip):** Archivos Gerber de fabricación, taladros NC Drill y reporte DRC.
 * **[`Firmware/`](https://github.com/victoriavbon/SwimCore/tree/main/Firmware):** Código fuente del microcontrolador (arquitectura no bloqueante con filtrado de vibración del motor).
 
 ---
